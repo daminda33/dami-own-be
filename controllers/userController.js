@@ -5,7 +5,7 @@ import jwt from "jsonwebtoken"
 export function createUser(req, res) {
 
     if (req.user == null){
-        res.json({
+        res.status(403).json({
             message: " Please login to create user"
         })
         return;
